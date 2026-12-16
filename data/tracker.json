@@ -1,0 +1,14 @@
+[
+ {"sort": "2026-12-11", "date": "11 Dec", "company": "Virgin Australia", "cat": "other", "status": "Staff data", "key": ["virgin australia", "virgin"],
+  "text": "Employment details of current and former staff held on a third-party platform were accessed without authorisation."},
+ {"sort": "2026-12-10b", "date": "10 Dec", "company": "David Jones", "cat": "retail", "status": "Data exposed", "key": ["david jones"],
+  "text": "Customer details were exposed. The company was remediating at the time of reports."},
+ {"sort": "2026-12-10a", "date": "10 Dec", "company": "Bunnings", "cat": "retail", "status": "Data exposed", "key": ["bunnings"],
+  "text": "Names, email addresses and phone numbers for about 70,000 customers and suppliers were accessed."},
+ {"sort": "2026-12-09", "date": "9 Dec", "company": "NAB", "cat": "banking", "status": "Restored", "key": ["nab "],
+  "text": "A DDoS attack knocked out internet and mobile banking from about 4:45pm AEDT. Services were restored by the next morning. NAB said no accounts or data were compromised."},
+ {"sort": "2026-12-08", "date": "8 Dec", "company": "Australia Post", "cat": "other", "status": "Data exposed", "key": ["australia post"],
+  "text": "Names, addresses and emails for about 5 million customers were exposed, along with staff files. Reports differ on the staff count."},
+ {"sort": "2026-12-03", "date": "3–4 Dec", "company": "Woolworths Group", "cat": "retail", "status": "Ongoing", "key": ["woolworths", "woolies"],
+  "text": "Unusual activity detected the evening of 3 December. Two attacks in under a week, a customer database of about 14 million records, online shopping halted, and supply to stores disrupted across Australia and New Zealand."}
+]
