@@ -5,6 +5,8 @@ A page with no primary source, or no confirmed fact, is built as noindex (kept o
 import json,glob,html,sys,os
 D='https://'+(sys.argv[1] if len(sys.argv)>1 else 'cyberattackupdates.com')
 e=html.escape
+GH='''<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({\'gtm.start\':new Date().getTime(),event:\'gtm.js\'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=\'dataLayer\'?\'&l=\'+l:\'\';j.async=true;j.src=\'https://www.googletagmanager.com/gtm.js?id=\'+i+dl;f.parentNode.insertBefore(j,f);})(window,document,\'script\',\'dataLayer\',\'GTM-PS7FBQWL\');</script>'''
+GN='''<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PS7FBQWL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>'''
 def lst(items,fn): return ''.join(fn(i) for i in items)
 def build(p):
     d=json.load(open(p)); s=d['slug']
@@ -36,12 +38,12 @@ def build(p):
 <p class="note">Last updated {e(d['updated'])}. We update this page as facts change.</p>'''
     head=f'''<!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}</title><meta name="description" content="{e(desc)}">
+<title>{e(title)}</title>'''+GH+'''<meta name="description" content="{e(desc)}">
 <meta name="robots" content="{'index, follow, max-image-preview:large' if ok else 'noindex, follow'}">
 <link rel="canonical" href="{url}"><meta property="og:url" content="{url}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="CyberAttackUpdates"><meta property="og:image" content="{D}/images/share.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../images/logo-profile.png"><link rel="stylesheet" href="../styles.css">
 <script type="application/ld+json">{json.dumps(ld)}</script></head>
-<body><header><a class="brand" href="../index.html"><img src="../images/logo-profile.png" alt="" width="44" height="44">Cyber<b>Attack</b>Updates</a><nav><a href="../index.html">Home</a><a href="../tracker.html">Tracker</a><a href="../supermarkets.html">Supermarkets</a><a href="../banks.html">Banks</a><a href="../ai-claims.html">AI claims</a><a href="../faq.html">FAQ</a></nav></header>
+<body>'''+GN+'''<header><a class="brand" href="../index.html"><img src="../images/logo-profile.png" alt="" width="44" height="44">Cyber<b>Attack</b>Updates</a><nav><a href="../index.html">Home</a><a href="../tracker.html">Tracker</a><a href="../supermarkets.html">Supermarkets</a><a href="../banks.html">Banks</a><a href="../ai-claims.html">AI claims</a><a href="../faq.html">FAQ</a></nav></header>
 <div class="page wide">'''
     foot='''</div><footer>&copy; CyberAttackUpdates &middot; <a href="../about.html">About</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a> &middot; <a href="../disclaimer.html">Disclaimer</a><p class="note" style="max-width:900px;margin:12px auto 0;text-align:center">General information from public sources, not security, legal or financial advice. Not affiliated with any company mentioned. <a href="../disclaimer.html">Full disclaimer</a></p></footer></body></html>'''
     open(f'incidents/{s}.html','w').write(head+body+foot)
