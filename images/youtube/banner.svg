@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" width="2560" height="1440">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E2B3B"/><stop offset="1" stop-color="#06121A"/></linearGradient>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#16414B" stroke-width="2" opacity=".5"/></pattern></defs>
+<rect width="2560" height="1440" fill="url(#g)"/><rect width="2560" height="1440" fill="url(#grid)"/>
+<g transform="translate(446 476) scale(.6)">
+<path d="M400 140 L610 210 V405 C610 530 525 600 400 668 C275 600 190 530 190 405 V210 Z" fill="#0B2230" stroke="#19D3C5" stroke-width="24" stroke-linejoin="round"/>
+<path d="M245 420 H335 L368 340 L420 500 L458 395 L480 420 H555" fill="none" stroke="#EAF6F6" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="598" cy="196" r="62" fill="#0B2230"/><circle cx="598" cy="196" r="50" fill="#FF5A5F"/><rect x="588" y="168" width="20" height="40" rx="10" fill="#fff"/><circle cx="598" cy="226" r="11" fill="#fff"/>
+</g>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="800">
+<text x="860" y="700" font-size="104" fill="#EAF6F6">Cyber <tspan fill="#19D3C5">Attack</tspan> Updates</text>
+<text x="864" y="772" font-size="46" font-weight="600" fill="#9FB9BE" letter-spacing="2">Stay Informed. Stay Secure.</text>
+<text x="864" y="836" font-size="30" font-weight="500" fill="#9FB9BE">Cyber attacks, breaches and scams in 30 seconds.</text>
+</g></svg>
