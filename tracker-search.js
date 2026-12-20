@@ -15,6 +15,8 @@
         var match = words.every(function (word) { return value.indexOf(word) !== -1; });
         var sector = index !== 1 || active === 'all' || item.dataset.cat === active;
         item.hidden = !(match && sector);
+        // Also set inline display for clients that still have the old cached stylesheet.
+        item.style.display = item.hidden ? 'none' : '';
         if (!item.hidden) visible++;
       });
       return visible;
