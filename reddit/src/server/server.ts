@@ -92,7 +92,7 @@ async function routeMenuNewPost(): Promise<UiResponse> {
 }
 
 async function routeAppInstall(): Promise<TriggerResponse> {
-  await reddit.submitCustomPost({title: context.appSlug})
+  // Installation must not create an unsolicited placeholder post.
   return {}
 }
 
